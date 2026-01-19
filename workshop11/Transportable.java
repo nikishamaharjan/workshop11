@@ -1,0 +1,15 @@
+package workshop11;
+
+
+/**
+ * Write a description of class Transportable here.
+ *
+ * @author (your name)
+ * @version (a version number or a date)
+ */
+// Transportable.java
+public interface Transportable {
+
+    double calculateTransportCost();
+    String getTransportMethod();
+}
